@@ -162,4 +162,4 @@ The backend is deployed on **Render**. To deploy your own instance:
 ## Author
 
 **P. Sai Vignesh**  
-[GitHub](https://github.com/Saivignesh67) · [LinkedIn](https://linkedin.com/in/sai-vignesh-potnuru-6202163a0)
+[GitHub](https://github.com/Saivignesh67) · [LinkedIn](https://www.linkedin.com/in/sai-vignesh-potnuru-413129275/)
